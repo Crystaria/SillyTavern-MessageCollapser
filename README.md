@@ -28,6 +28,14 @@ Automatically collapse long messages in chat, keeping your interface clean. Supp
 
 ## 📦 Installation
 
+Install using SillyTavern's extension installer from the URL:
+
+```
+https://github.com/Crystaria/SillyTavern-MessageCollapser
+```
+
+Alternatively, you can install manually:
+
 1. **Download the extension**
 
    Visit https://github.com/Crystaria/SillyTavern-MessageCollapser
